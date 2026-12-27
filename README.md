@@ -8,4 +8,4 @@ Lately I've been making things like [Subak](https://devpost.com/software/subak),
 
 You can see more on my website: [devinfitzpatrick.dev](https://www.devinfitzpatrick.dev)
 
-When I'm not working, I'm at the gym, snowboarding, playing basketball, or rewatching Spider-Man movies. Happy to chat about anything: devinfitzpatrick@berkeley.edu
+When I'm not working, I'm at the gym, snowboarding, playing basketball, or rewatching Spider-Man movies. Happy to chat about anything: devinfitzpatrick[at]berkeley[dot]edu
